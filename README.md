@@ -1,5 +1,21 @@
 # NetCheck
 
+## 📥 Download NetCheck
+
+<p align="center">
+  <a href="https://github.com/dilshadkhann/netcheck/releases/latest/download/NetCheck-2.2.1.apk">
+    <img src="https://img.shields.io/badge/Download-Android%20APK-2EA44F?style=for-the-badge&logo=android&logoColor=white" alt="Download NetCheck APK">
+  </a>
+  <a href="https://github.com/dilshadkhann/netcheck/releases/tag/v2.2.1">
+    <img src="https://img.shields.io/badge/Release-v2.2.1-blue?style=for-the-badge" alt="Release v2.2.1">
+  </a>
+</p>
+
+Download the latest Android APK directly from GitHub Releases. No separate account or subscription is required to download this public release.
+
+---
+
+
 **Your Internet Connection's Black Box.**
 
 NetCheck is an Android network diagnostics and monitoring application built with Python and Kivy. It brings essential internet connection testing, network diagnostics, usage history, and connectivity insights into one mobile application.
